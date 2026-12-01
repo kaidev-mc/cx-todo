@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:00:44",
+ "updated": "2026-12-01T11:31:07",
  "todo": [
   {
    "course": "中华文化概论",
@@ -12,6 +12,24 @@
    "kind": "作业",
    "title": "节庆文化作业",
    "status": "To be Submitted"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "万用表",
+   "status": "Expired"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "切变模量",
+   "status": "Expired"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "磁阻效应",
+   "status": "Expired"
   },
   {
    "course": "大学物理实验A2",
@@ -1202,6 +1220,60 @@
    "kind": "考试",
    "title": "向量代数与空间解析几何测验题（不强制，自愿完成，考试时间120分钟，2026年4月6日23:00收卷",
    "status": "Expired"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "测温电桥",
+   "status": "Completed"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "万用表",
+   "status": "Expired"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "磁阻效应",
+   "status": "Expired"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "切变模量",
+   "status": "Expired"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "示波器实验",
+   "status": "Completed"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "杨氏模量（拉伸法）",
+   "status": "Completed"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "液体电导率",
+   "status": "Completed"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "惠斯通电桥",
+   "status": "Completed"
+  },
+  {
+   "course": "大学物理实验A",
+   "kind": "考试",
+   "title": "误差理论与基本测量",
+   "status": "Completed"
   },
   {
    "course": "程序设计基础",
