@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:05:00",
+ "updated": "2026-12-04T11:32:10",
  "todo": [
   {
    "course": "中华文化概论",
@@ -42,6 +42,12 @@
    "kind": "考试",
    "title": "测温电桥",
    "status": "Expired"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业-数制与码制",
+   "status": "To be Submitted"
   },
   {
    "course": "数据结构与算法",
@@ -266,6 +272,12 @@
    "kind": "考试",
    "title": "计科院2026年下半年第28期党校培训结业考试",
    "status": "Completed"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业-数制与码制",
+   "status": "To be Submitted"
   },
   {
    "course": "数字逻辑与数字系统",
