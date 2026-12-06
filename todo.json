@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:06:40",
+ "updated": "2026-12-06T03:46:53",
  "todo": [
   {
    "course": "中华文化概论",
@@ -47,6 +47,24 @@
    "course": "数字逻辑与数字系统",
    "kind": "作业",
    "title": "作业-数制与码制",
+   "status": "To be Submitted"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业3-3 时序逻辑电路分析-副本",
+   "status": "To be Submitted"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业3-4 时序逻辑电路设计",
+   "status": "To be Submitted"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业4-2 存储容量扩展",
    "status": "To be Submitted"
   },
   {
@@ -272,6 +290,24 @@
    "kind": "考试",
    "title": "计科院2026年下半年第28期党校培训结业考试",
    "status": "Completed"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业3-4 时序逻辑电路设计",
+   "status": "To be Submitted"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业3-3 时序逻辑电路分析-副本",
+   "status": "To be Submitted"
+  },
+  {
+   "course": "数字逻辑与数字系统",
+   "kind": "作业",
+   "title": "作业4-2 存储容量扩展",
+   "status": "To be Submitted"
   },
   {
    "course": "数字逻辑与数字系统",
