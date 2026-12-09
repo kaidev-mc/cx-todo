@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:08:08",
+ "updated": "2026-12-09T07:27:43",
  "todo": [
   {
    "course": "中华文化概论",
@@ -42,12 +42,6 @@
    "kind": "考试",
    "title": "测温电桥",
    "status": "Expired"
-  },
-  {
-   "course": "数字逻辑与数字系统",
-   "kind": "作业",
-   "title": "作业-数制与码制",
-   "status": "To be Submitted"
   },
   {
    "course": "数字逻辑与数字系统",
@@ -313,7 +307,7 @@
    "course": "数字逻辑与数字系统",
    "kind": "作业",
    "title": "作业-数制与码制",
-   "status": "To be Submitted"
+   "status": "Completed"
   },
   {
    "course": "数字逻辑与数字系统",
