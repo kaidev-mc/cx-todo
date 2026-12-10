@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:27:43",
+ "updated": "2026-12-10T11:06:14",
  "todo": [
   {
    "course": "中华文化概论",
@@ -42,24 +42,6 @@
    "kind": "考试",
    "title": "测温电桥",
    "status": "Expired"
-  },
-  {
-   "course": "数字逻辑与数字系统",
-   "kind": "作业",
-   "title": "作业3-3 时序逻辑电路分析-副本",
-   "status": "To be Submitted"
-  },
-  {
-   "course": "数字逻辑与数字系统",
-   "kind": "作业",
-   "title": "作业3-4 时序逻辑电路设计",
-   "status": "To be Submitted"
-  },
-  {
-   "course": "数字逻辑与数字系统",
-   "kind": "作业",
-   "title": "作业4-2 存储容量扩展",
-   "status": "To be Submitted"
   },
   {
    "course": "数据结构与算法",
@@ -289,19 +271,19 @@
    "course": "数字逻辑与数字系统",
    "kind": "作业",
    "title": "作业3-4 时序逻辑电路设计",
-   "status": "To be Submitted"
+   "status": "Completed"
   },
   {
    "course": "数字逻辑与数字系统",
    "kind": "作业",
    "title": "作业3-3 时序逻辑电路分析-副本",
-   "status": "To be Submitted"
+   "status": "Completed"
   },
   {
    "course": "数字逻辑与数字系统",
    "kind": "作业",
    "title": "作业4-2 存储容量扩展",
-   "status": "To be Submitted"
+   "status": "Completed"
   },
   {
    "course": "数字逻辑与数字系统",
